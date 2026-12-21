@@ -2,7 +2,7 @@
 
 Both packages are released together with the same version number.
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-21)
 
 First release.
 
