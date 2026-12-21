@@ -23,7 +23,7 @@ Options:
   -v, --version     Show the version
 
 Writes <name>_icon.<ext> and <name>_wordmark.<ext> for each file it can split.
-No code? Use it in the browser: https://wingback.cloud/tools/logo-splitter/
+No code? Use it in the browser: https://wingback.cloud/logosplitter/
 `;
 
 function version(): string {

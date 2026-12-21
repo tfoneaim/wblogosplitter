@@ -20,7 +20,7 @@ resolution.
 | ![Wingback logo](examples/wingback/wingback.svg) | ![Wingback icon](examples/wingback/wingback_icon.svg) | ![Wingback wordmark](examples/wingback/wingback_wordmark.svg) |
 
 **No code needed?** Use it in your browser at
-**[wingback.cloud/tools/logo-splitter](https://wingback.cloud/tools/logo-splitter/)**.
+**[wingback.cloud/logosplitter](https://wingback.cloud/logosplitter/)**.
 
 ## Packages
 

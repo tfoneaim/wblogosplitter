@@ -9,7 +9,7 @@ npm install @wingbackcloud/logo-splitter
 
 Prefer a command line? See
 [`@wingbackcloud/logo-splitter-cli`](https://www.npmjs.com/package/@wingbackcloud/logo-splitter-cli).
-No code at all? [wingback.cloud/tools/logo-splitter](https://wingback.cloud/tools/logo-splitter/).
+No code at all? [wingback.cloud/logosplitter](https://wingback.cloud/logosplitter/).
 
 ## Browser: file in, files out
 
