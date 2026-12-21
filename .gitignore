@@ -5,3 +5,5 @@ coverage/
 .DS_Store
 # CLI test output
 packages/cli/test/.out/
+# Copied from the root LICENSE when a package is packed for npm
+packages/*/LICENSE
