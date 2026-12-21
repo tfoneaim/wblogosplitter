@@ -1,0 +1,63 @@
+{
+  "name": "@wingback/logo-splitter-cli",
+  "version": "0.1.0",
+  "description": "Command line for @wingback/logo-splitter: split logo files into icon and wordmark files.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "logo-splitter": "./dist/cli.js"
+  },
+  "main": "./dist/node.js",
+  "types": "./dist/node.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/node.d.ts",
+      "import": "./dist/node.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "cp ../../LICENSE ./LICENSE && pnpm build"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@wingback/logo-splitter": "workspace:^",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5"
+  },
+  "keywords": [
+    "logo",
+    "split",
+    "wordmark",
+    "icon",
+    "cli",
+    "svg",
+    "png"
+  ],
+  "homepage": "https://wingback.cloud/tools/logo-splitter/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tfoneaim/wblogosplitter.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/tfoneaim/wblogosplitter/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
