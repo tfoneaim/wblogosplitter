@@ -1,7 +1,7 @@
 {
   "name": "wblogosplitter",
   "private": true,
-  "description": "Split a logo into its icon and its wordmark. Workspace root for @wingback/logo-splitter and its CLI.",
+  "description": "Split a logo into its icon and its wordmark. Workspace root for @wingbackcloud/logo-splitter and its CLI.",
   "license": "MIT",
   "packageManager": "pnpm@9.15.9",
   "engines": {

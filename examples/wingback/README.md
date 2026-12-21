@@ -8,7 +8,7 @@
 Made with:
 
 ```sh
-npx @wingback/logo-splitter-cli examples/wingback/wingback.svg
+npx @wingbackcloud/logo-splitter-cli examples/wingback/wingback.svg
 ```
 
 The input is an Adobe Illustrator export. Both parts are lossless: each file

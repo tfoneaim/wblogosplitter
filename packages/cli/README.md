@@ -1,9 +1,9 @@
-# @wingback/logo-splitter-cli
+# @wingbackcloud/logo-splitter-cli
 
 Split logo files into icon and wordmark files from the command line.
 
 ```sh
-npx @wingback/logo-splitter-cli logo.svg
+npx @wingbackcloud/logo-splitter-cli logo.svg
 # ✓ logo.svg: split, icon left
 #   → logo_icon.svg
 #   → logo_wordmark.svg
@@ -28,7 +28,7 @@ Usage: logo-splitter [options] <file...>
 ## Node API
 
 ```ts
-import { splitPath, splitBuffer } from "@wingback/logo-splitter-cli";
+import { splitPath, splitBuffer } from "@wingbackcloud/logo-splitter-cli";
 
 const { result, written } = await splitPath("logo.svg", { outDir: "parts" });
 const { result, parts } = splitBuffer(bytes, "png"); // parts.icon / parts.wordmark are Buffers
@@ -39,7 +39,7 @@ Also exported: `decodePng`, `encodePng`, `rasterizeSvg`, `inputKind`, and
 
 SVGs are rasterised for the analysis with [resvg](https://github.com/thx/resvg-js);
 PNGs are decoded with [pngjs](https://github.com/pngjs/pngjs). The splitting
-itself is [`@wingback/logo-splitter`](https://www.npmjs.com/package/@wingback/logo-splitter).
+itself is [`@wingbackcloud/logo-splitter`](https://www.npmjs.com/package/@wingbackcloud/logo-splitter).
 
 ## License
 

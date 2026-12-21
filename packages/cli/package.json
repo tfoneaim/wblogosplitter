@@ -1,7 +1,7 @@
 {
-  "name": "@wingback/logo-splitter-cli",
+  "name": "@wingbackcloud/logo-splitter-cli",
   "version": "0.1.0",
-  "description": "Command line for @wingback/logo-splitter: split logo files into icon and wordmark files.",
+  "description": "Command line for @wingbackcloud/logo-splitter: split logo files into icon and wordmark files.",
   "license": "MIT",
   "type": "module",
   "bin": {
@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
-    "@wingback/logo-splitter": "workspace:^",
+    "@wingbackcloud/logo-splitter": "workspace:^",
     "pngjs": "^7.0.0"
   },
   "devDependencies": {

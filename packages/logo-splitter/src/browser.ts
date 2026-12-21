@@ -1,5 +1,5 @@
 /**
- * `@wingback/logo-splitter/browser`: from a dropped file to two finished
+ * `@wingbackcloud/logo-splitter/browser`: from a dropped file to two finished
  * files, entirely in the browser. Nothing is uploaded anywhere.
  *
  * Raster files (PNG, WebP, GIF) are decoded with `createImageBitmap`, so they

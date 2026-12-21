@@ -1,5 +1,5 @@
 {
-  "name": "@wingback/logo-splitter",
+  "name": "@wingbackcloud/logo-splitter",
   "version": "0.1.0",
   "description": "Split a logo into its icon and its wordmark. Deterministic, no AI, no dependencies, runs in the browser and in Node.",
   "license": "MIT",

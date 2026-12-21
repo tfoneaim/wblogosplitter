@@ -1,10 +1,10 @@
 /**
- * `@wingback/logo-splitter`: split a logo into its icon and its wordmark.
+ * `@wingbackcloud/logo-splitter`: split a logo into its icon and its wordmark.
  *
  * This entry point is pure and runs anywhere (browser, Web Worker, Node,
  * Deno, Bun). For a file-in, files-out helper in the browser, import
- * `@wingback/logo-splitter/browser`; for the command line, use
- * `@wingback/logo-splitter-cli`.
+ * `@wingbackcloud/logo-splitter/browser`; for the command line, use
+ * `@wingbackcloud/logo-splitter-cli`.
  */
 export type {
   Box,

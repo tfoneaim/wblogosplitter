@@ -7,7 +7,7 @@ Issues and pull requests are welcome.
 ```sh
 pnpm install
 pnpm check                                          # format, build, typecheck, unit tests
-pnpm --filter @wingback/logo-splitter test:browser  # needs: pnpm --filter @wingback/logo-splitter exec playwright install
+pnpm --filter @wingbackcloud/logo-splitter test:browser  # needs: pnpm --filter @wingbackcloud/logo-splitter exec playwright install
 ```
 
 ## Rules

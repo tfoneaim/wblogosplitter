@@ -37,6 +37,6 @@ jobs:
           node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - run: pnpm --filter @wingback/logo-splitter exec playwright install --with-deps chromium firefox webkit
-      - run: pnpm --filter @wingback/logo-splitter build
-      - run: pnpm --filter @wingback/logo-splitter test:browser
+      - run: pnpm --filter @wingbackcloud/logo-splitter exec playwright install --with-deps chromium firefox webkit
+      - run: pnpm --filter @wingbackcloud/logo-splitter build
+      - run: pnpm --filter @wingbackcloud/logo-splitter test:browser

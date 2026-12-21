@@ -24,21 +24,21 @@ resolution.
 
 ## Packages
 
-| Package                                             | What it is                                                                                                                |
-| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| [`@wingback/logo-splitter`](packages/logo-splitter) | The library. Pure core plus a `/browser` entry point that turns a `File` into two `Blob`s. No dependencies.               |
-| [`@wingback/logo-splitter-cli`](packages/cli)       | The `logo-splitter` command and a Node API for files on disk. Uses pngjs and resvg, so the library stays dependency-free. |
+| Package                                                  | What it is                                                                                                                |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [`@wingbackcloud/logo-splitter`](packages/logo-splitter) | The library. Pure core plus a `/browser` entry point that turns a `File` into two `Blob`s. No dependencies.               |
+| [`@wingbackcloud/logo-splitter-cli`](packages/cli)       | The `logo-splitter` command and a Node API for files on disk. Uses pngjs and resvg, so the library stays dependency-free. |
 
 ## Command line
 
 ```sh
-npx @wingback/logo-splitter-cli logo.svg
+npx @wingbackcloud/logo-splitter-cli logo.svg
 # ✓ logo.svg: split, icon left
 #   → logo_icon.svg
 #   → logo_wordmark.svg
 
-npx @wingback/logo-splitter-cli --out parts/ brand/*.png
-npx @wingback/logo-splitter-cli --json --dry-run logo.png
+npx @wingbackcloud/logo-splitter-cli --out parts/ brand/*.png
+npx @wingbackcloud/logo-splitter-cli --json --dry-run logo.png
 ```
 
 Exit code 0 when every file split, 2 when at least one could not be split
@@ -47,7 +47,7 @@ Exit code 0 when every file split, 2 when at least one could not be split
 ## In the browser
 
 ```ts
-import { splitFile } from "@wingback/logo-splitter/browser";
+import { splitFile } from "@wingbackcloud/logo-splitter/browser";
 
 const { result, parts, extension } = await splitFile(file); // a File from <input type="file"> or a drop
 if (result.status === "split") {
@@ -63,7 +63,7 @@ if (result.status === "split") {
 Bring your own decoder; the core only needs RGBA pixels.
 
 ```ts
-import { splitLogo, prepareForAnalysis, cropImage } from "@wingback/logo-splitter";
+import { splitLogo, prepareForAnalysis, cropImage } from "@wingbackcloud/logo-splitter";
 
 const original = { data, width, height }; // RGBA, e.g. from ImageData or sharp().raw()
 const result = splitLogo(prepareForAnalysis(original)); // analyse at ≤1024 px
@@ -98,7 +98,7 @@ full.
 ```sh
 pnpm install
 pnpm check            # format, build, typecheck, all unit tests
-pnpm --filter @wingback/logo-splitter test:browser   # Chromium, Firefox, WebKit smoke test
+pnpm --filter @wingbackcloud/logo-splitter test:browser   # Chromium, Firefox, WebKit smoke test
 ```
 
 Docs: [how the algorithm works](docs/ALGORITHM.md) ·

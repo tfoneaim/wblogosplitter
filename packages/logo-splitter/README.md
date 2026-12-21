@@ -1,20 +1,20 @@
-# @wingback/logo-splitter
+# @wingbackcloud/logo-splitter
 
 Split a logo into its icon and its wordmark. Deterministic, no AI, no
 dependencies; runs in the browser, in Web Workers and in Node.
 
 ```sh
-npm install @wingback/logo-splitter
+npm install @wingbackcloud/logo-splitter
 ```
 
 Prefer a command line? See
-[`@wingback/logo-splitter-cli`](https://www.npmjs.com/package/@wingback/logo-splitter-cli).
+[`@wingbackcloud/logo-splitter-cli`](https://www.npmjs.com/package/@wingbackcloud/logo-splitter-cli).
 No code at all? [wingback.cloud/tools/logo-splitter](https://wingback.cloud/tools/logo-splitter/).
 
 ## Browser: file in, files out
 
 ```ts
-import { splitFile } from "@wingback/logo-splitter/browser";
+import { splitFile } from "@wingbackcloud/logo-splitter/browser";
 
 const split = await splitFile(file);
 // split.result   → { status: "split", icon, wordmark, layout } | { status: "not_splittable", reason }
@@ -55,7 +55,7 @@ Every threshold is exported as a constant (`SPLIT_CONFIDENCE_MIN`,
 
 ```ts
 import sharp from "sharp";
-import { splitLogo, prepareForAnalysis, cropImage } from "@wingback/logo-splitter";
+import { splitLogo, prepareForAnalysis, cropImage } from "@wingbackcloud/logo-splitter";
 
 const { data, info } = await sharp("logo.png")
   .ensureAlpha()

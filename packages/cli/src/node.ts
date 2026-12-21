@@ -1,5 +1,5 @@
 /**
- * Node API of `@wingback/logo-splitter-cli`: split logo files on disk.
+ * Node API of `@wingbackcloud/logo-splitter-cli`: split logo files on disk.
  *
  * PNG files are decoded with pngjs (pure JavaScript). SVG files are
  * rasterised for the analysis with resvg, and the parts are cut from the SVG
@@ -20,7 +20,7 @@ import {
   type FailureReason,
   type RgbaImage,
   type SplitResult,
-} from "@wingback/logo-splitter";
+} from "@wingbackcloud/logo-splitter";
 
 /** Decodes PNG bytes into RGBA. */
 export function decodePng(bytes: Uint8Array): RgbaImage {

@@ -26,7 +26,7 @@ importers:
       '@resvg/resvg-js':
         specifier: ^2.6.2
         version: 2.6.2
-      '@wingback/logo-splitter':
+      '@wingbackcloud/logo-splitter':
         specifier: workspace:^
         version: link:../logo-splitter
       pngjs:

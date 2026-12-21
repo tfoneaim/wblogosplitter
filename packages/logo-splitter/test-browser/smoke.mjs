@@ -1,5 +1,5 @@
 /**
- * Browser smoke test for `@wingback/logo-splitter/browser`.
+ * Browser smoke test for `@wingbackcloud/logo-splitter/browser`.
  *
  * The unit tests run in Node, which has no canvas, no createImageBitmap and no
  * SVG renderer, so the browser entry point would otherwise be untested. This

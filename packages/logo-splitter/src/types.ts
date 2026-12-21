@@ -1,5 +1,5 @@
 /**
- * Public types shared by every entry point of `@wingback/logo-splitter`.
+ * Public types shared by every entry point of `@wingbackcloud/logo-splitter`.
  */
 
 /**

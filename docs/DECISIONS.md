@@ -66,7 +66,7 @@ the same version number.
 
 ## D-04: Names: `@wingback` on npm, "icon" and "wordmark" in the API
 
-**Date:** 2026-12-21 · **Status:** accepted
+**Date:** 2026-12-21 · **Status:** the npm part superseded by D-11; the naming of icon and wordmark stands
 
 **Decision.** Packages live under the `@wingback` npm organisation, so
 future Wingback Cloud packages share it. The API says `icon` and `wordmark`
@@ -163,3 +163,15 @@ SVG with `splitFile`. It runs in CI as its own job.
 the repository is the Wingback logo in `examples/wingback`, which shows the
 result in the README and is split by a test on every run. No other real
 logos are added: a trademark cannot be placed under the MIT licence.
+
+---
+
+## D-11: npm organisation `@wingbackcloud`
+
+**Date:** 2026-12-21 · **Status:** accepted · **Supersedes:** the npm part of D-04
+
+The npm organisation was created as `wingbackcloud`, which matches the
+product name Wingback Cloud. The packages are `@wingbackcloud/logo-splitter`
+and `@wingbackcloud/logo-splitter-cli`; future Wingback Cloud packages go in
+the same organisation. No version had been published under `@wingback`, so
+nothing had to be deprecated.

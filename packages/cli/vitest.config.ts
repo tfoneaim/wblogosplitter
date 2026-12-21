@@ -5,7 +5,7 @@ export default defineConfig({
   resolve: {
     // Test against the library's source, so a stale dist/ can never hide a change.
     alias: {
-      "@wingback/logo-splitter": fileURLToPath(
+      "@wingbackcloud/logo-splitter": fileURLToPath(
         new URL("../logo-splitter/src/index.ts", import.meta.url),
       ),
     },
