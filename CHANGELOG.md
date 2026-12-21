@@ -2,6 +2,11 @@
 
 Both packages are released together with the same version number.
 
+## 0.1.1 (2026-12-21)
+
+- The package homepage and the CLI's help text link to the tool at
+  https://wingback.cloud/logosplitter/.
+
 ## 0.1.0 (2026-12-21)
 
 First release.
