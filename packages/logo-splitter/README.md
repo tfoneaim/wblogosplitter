@@ -49,7 +49,7 @@ Types: `RgbaImage`, `Box`, `RelBox`, `LogoPart`, `Layout`
 
 Every threshold is exported as a constant (`SPLIT_CONFIDENCE_MIN`,
 `CLUSTER_GAP_FACTOR`, …) and documented in
-[docs/ALGORITHM.md](https://github.com/tfoneaim/wblogosplitter/blob/main/docs/ALGORITHM.md).
+[docs/ALGORITHM.md](https://github.com/tf1aim/wblogosplitter/blob/main/docs/ALGORITHM.md).
 
 ### With your own decoder (example: sharp in Node)
 

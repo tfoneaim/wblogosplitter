@@ -45,11 +45,11 @@
   "homepage": "https://wingback.cloud/logosplitter/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tfoneaim/wblogosplitter.git",
+    "url": "git+https://github.com/tf1aim/wblogosplitter.git",
     "directory": "packages/logo-splitter"
   },
   "bugs": {
-    "url": "https://github.com/tfoneaim/wblogosplitter/issues"
+    "url": "https://github.com/tf1aim/wblogosplitter/issues"
   },
   "engines": {
     "node": ">=18"
